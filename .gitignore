@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pkl
+*.log
+*.db
+out/
+out_augmented/
+checkpoints/
+*.safetensors
+.cache/
